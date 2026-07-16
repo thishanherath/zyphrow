@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../core/theme/app_theme.dart';
+
 class ZyphrowApp extends StatelessWidget {
   const ZyphrowApp({super.key});
 
@@ -8,9 +10,12 @@ class ZyphrowApp extends StatelessWidget {
     return MaterialApp(
       title: 'Zyphrow',
       debugShowCheckedModeBanner: false,
+
+      theme: AppTheme.lightTheme,
+
       home: const Scaffold(
         body: Center(
-          child: Text('Welcome to Zyphrow!'),
+          child: Text("Welcome to Zyphrow"),
         ),
       ),
     );
