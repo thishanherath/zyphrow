@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:frontend/app/route_names.dart';
-import 'package:frontend/app/routes.dart';
 
+import 'app_router.dart';
 import '../core/theme/app_theme.dart';
 
 class ZyphrowApp extends StatelessWidget {
@@ -9,14 +8,11 @@ class ZyphrowApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Zyphrow',
+    return MaterialApp.router(
       debugShowCheckedModeBanner: false,
-
+      title: 'Zyphrow',
       theme: AppTheme.lightTheme,
-
-      initialRoute: RouteNames.splash,
-      routes: AppRoutes.routes,
+      routerConfig: AppRouter.router,
     );
   }
 }
