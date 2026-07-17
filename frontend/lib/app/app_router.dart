@@ -1,4 +1,5 @@
 import 'package:frontend/app/route_names.dart';
+import 'package:frontend/features/auth/forgot_password_screen.dart';
 import 'package:frontend/features/auth/login_screen.dart';
 import 'package:frontend/features/auth/register_screen.dart';
 import 'package:frontend/features/dashboard/dashboard_screen.dart';
@@ -25,6 +26,10 @@ class AppRouter {
     GoRoute(
       path: RouteNames.dashboard,
       builder: (context, state) => const DashboardScreen(),
+    ),
+    GoRoute(
+      path: RouteNames.forgotPassword,
+      builder: (context, state) => const ForgotPasswordScreen(),
     ),
   ]);
 }
